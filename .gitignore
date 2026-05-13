@@ -1,0 +1,20 @@
+# Data and results — not shared publicly
+data/
+results/
+*.csv
+*.pkl
+*.joblib
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+*.env
+venv/
+.venv/
